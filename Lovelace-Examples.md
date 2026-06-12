@@ -2,7 +2,7 @@
 
 Here are some YAML snippets you can copy directly into your Home Assistant Lovelace dashboards to create a beautiful aviation control panel.
 
-### New dashboard card V1.0 beta
+### New dashboard JS card V1.0 beta
 Thanks for the data (Bruh).
 
 
@@ -10,7 +10,7 @@ Thanks for the data (Bruh).
 0
 
 
-### NEW DASHBOARD RELEASED V2.0.3
+### NEW DASHBOARD RELEASED V2.0.3 Non JS
 <img width="1213" height="832" alt="{C6D30107-83AB-4493-9368-2624F654A40D}" src="https://github.com/user-attachments/assets/d8e3b5dd-6b2e-47ef-b15a-537162b26f19" />
 
 Look at the first plane entry u can now see as well the spotted time in purple, i sadly have only one during the screen capture. 
