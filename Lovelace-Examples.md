@@ -2,8 +2,8 @@
 
 Here are some YAML snippets you can copy directly into your Home Assistant Lovelace dashboards to create a beautiful aviation control panel.
 
-### New dashboard JS card V1.0 beta
-Thanks for the data (Bruh).
+~~### New dashboard JS card V1.0 beta~~
+~~Thanks for the data (Bruh).~~
 
 
 <img width="1598" height="783" alt="NEWCARD" src="https://github.com/user-attachments/assets/6a94d54e-b2c9-41f1-9356-d0f1b9048d95" />
